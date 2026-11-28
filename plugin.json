@@ -2,7 +2,7 @@
   "id": "WorkshopRS485",
   "name": "RS485 Devices",
   "author": "jhonf441",
-  "version": "2.9.0",
+  "version": "2.9.1",
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/jhonf441/WorkshopRS485",
   "tags": [
@@ -67,9 +67,9 @@
     "workshop_api.py"
   ],
   "dwcFiles": [
-    "css/WorkshopRS485.d4e4c3b5.css",
-    "css/WorkshopRS485.d4e4c3b5.css.gz",
-    "js/WorkshopRS485.b28d24ec.js",
-    "js/WorkshopRS485.b28d24ec.js.gz"
+    "css/WorkshopRS485.6f68dd26.css",
+    "css/WorkshopRS485.6f68dd26.css.gz",
+    "js/WorkshopRS485.e835dff1.js",
+    "js/WorkshopRS485.e835dff1.js.gz"
   ]
 }

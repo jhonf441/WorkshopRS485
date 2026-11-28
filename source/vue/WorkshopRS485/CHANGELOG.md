@@ -1,5 +1,9 @@
 # WorkshopRS485 -- historial de versiones
 
+## 2.9.1 -- 2026-11-28
+
+- fix: buttons, chips and tabs no longer show a framed shadow around them (the invisible touch area was drawing Vuetify's raise shadow)
+
 ## 2.9.0 -- 2026-11-23
 
 - Family scale (FAMILIA-REDISENO tanda 4): every x-small button (about 40) and the icons inside them go to 32 / 16; data chips stay at 24; the touch area is the family 40.
